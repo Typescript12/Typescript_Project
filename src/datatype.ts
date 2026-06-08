@@ -1,15 +1,15 @@
-// let age: number = 25;
-// console.log(age)
+let age: number = 25;
+console.log(age)
 
-// let name = " Rekha";
-// console.log(name)
+let name = " Rekha";
+console.log(name)
 
 
-// let isloggedin : boolean= false;
-// console.log(isloggedin)
+let isloggedin : boolean= false;
+console.log(isloggedin)
 
-// let sonage : number = 24
-// console.log(age + sonage)
+let sonage : number = 24
+console.log(age + sonage)
 
 
 
