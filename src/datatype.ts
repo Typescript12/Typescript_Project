@@ -106,3 +106,21 @@ if(typeof value === "string"){
     console.log(value.toLowerCase()) 
 }
 
+
+
+
+var x = 1;
+
+function test() {
+    var x = 2;
+
+    if (true) {
+        var x = 3;
+    }
+
+    console.log(x);
+}
+
+test();
+
+console.log(x);
