@@ -14,5 +14,5 @@ function test() {
 test(); 
 
 
-console.log(x);
+console.log(x); // 1
 
