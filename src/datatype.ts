@@ -9,7 +9,7 @@ let isloggedin : boolean= false;
 console.log(isloggedin)
 
 let sonage : number = 24
-console.log(age + sonage)
+console.log(age + sonage) // 49
 
 
 
@@ -22,7 +22,8 @@ let marks: number[] = [90,80,100];
 /**
  * 
  * Tuple -
- * A tuple is a special type of array that allows you to store values of different types in a specific order.
+ * A tuple is a special type of array that allows you to store values of different types in a specific 
+ * order.
  * A tuple is defined using square brackets [] and the types of the elements are specified in order.
  */
 let employee: [number, string, boolean] = [1, "Rekha", true];
@@ -80,8 +81,10 @@ console.log(data) // Rekha
  * Null and undefined -
  * Null and undefined are two special types in TypeScript that represent the absence of a value.
  * Null represents the intentional absence of any object value, while undefined represents the uninitialized state of a variable.
- * By default, both null and undefined are subtypes of all other types, which means you can assign null or undefined to any variable.
- * However, with the strictNullChecks option enabled, you cannot assign null or undefined to variables of other types unless explicitly allowed.
+ * By default, both null and undefined are subtypes of all other types, which means you can assign 
+ * null or undefined to any variable.
+ * However, with the strictNullChecks option enabled, you cannot assign null or undefined to
+ *  variables of other types unless explicitly allowed.
  */
 let n: null = null;
 let num;
@@ -96,7 +99,8 @@ console.log(n) // null
  unknown -
  * The unknown type is a type-safe counterpart of the any type. 
  * It represents any value but requires type checking before performing operations on it. 
- * You can assign any value to a variable of type unknown, but you cannot perform any operations on it without first checking its type.
+ * You can assign any value to a variable of type unknown, but you cannot perform any operations 
+ * on it without first checking its type.
  */
 let value:unknown;
 value = "jeon";
@@ -106,3 +110,21 @@ if(typeof value === "string"){
     console.log(value.toLowerCase()) 
 }
 
+
+
+
+var x = 1;
+
+function test() {
+    var x = 2;
+
+    if (true) {
+        var x = 3;
+    }
+
+    console.log(x);
+}
+
+test();
+
+console.log(x);
